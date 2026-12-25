@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hey, I'm Jet.
 
-<!--
-**JetArndt/JetArndt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Developer and creator of various software projects.
 
-Here are some ideas to get you started:
+### Currently working on:
+- **Zeax** - Software development
+- **Lagu Music Player** - Lightweight desktop music player
+- **PictusV2** - Image viewer
+- **FRAGD** - Local Network File sharer
+- **100Calc** - Calculator in 100 programming languages
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills:
+
+[![My Skills](https://skillicons.dev/icons?i=rust,cpp,c,python,java,js,ts,html,css,git,github,linux)](https://skillicons.dev)

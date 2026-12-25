@@ -1,7 +1,9 @@
 # Hey, I'm Jet.
 
 Developer and creator of various software projects.
+
 Ich lerne Deutsch
+
 I'm not using Linux atm but I love Linux 🤤
 
 ### Currently working on:

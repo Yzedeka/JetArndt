@@ -1,4 +1,4 @@
-# Hey, I'm Jet.
+# Hey, I'm Yze.
 
 Developer and creator of various software projects.
 
